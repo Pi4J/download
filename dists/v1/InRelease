@@ -4,50 +4,50 @@ Hash: SHA512
 Architectures: all
 Codename: v1
 Components: stable testing
-Date: Mon, 14 Dec 2026 08:30:19 +0000
+Date: Fri, 25 Dec 2026 19:26:00 +0000
 Label: The Pi4J Project
 Origin: https://pi4j.com/download
 Suite: v1
 MD5Sum:
- 14363be307d4e25b61fc5ad3240df4f7              165 Release
+ 230d6f22650c6ee111a5693aa321a6a3              165 Release
  cbcb54ab5bec45199b30d7e61055dc23             2626 stable/binary-all/Packages
- bb48290a8fa7d4283127563ff5cc38a2              889 stable/binary-all/Packages.gz
- 0971328b80454d88da9addf808dccd3a             1204 stable/binary-all/Release
+ 7209cdd4d2b13f7e6afd3d8bc12294db              889 stable/binary-all/Packages.gz
+ 3818d655b646fd753ea32b0c1da92665             1204 stable/binary-all/Release
  7d5b8bc41475361cc587cb96badbf4c5             2734 testing/binary-all/Packages
- 3e6f5ef4c37029fe17126a85fef390d2              895 testing/binary-all/Packages.gz
- e0e0fbaa07a83e954bfb4f4bcf735d89             1204 testing/binary-all/Release
+ 47a0f8a8403b841fd92d54f5c32d3a27              895 testing/binary-all/Packages.gz
+ 35d59095fbafa36dfa5cc7aed1c7009c             1204 testing/binary-all/Release
 SHA1:
- 4652186787097bfcb71f74e222959f87a71c1fd5              165 Release
+ cc0d849008e608048efc3435fb05f630d8db1d80              165 Release
  a5ba96d0cb0d700c4e8cc49712f77a10e8d7471f             2626 stable/binary-all/Packages
- aef71105697f90995ab0c36af635d5ea8d1010bf              889 stable/binary-all/Packages.gz
- 003c50afac738cb50009a05b863fcc0ab97d2c71             1204 stable/binary-all/Release
+ 60d7bb33371897ceb199451e506f71953e7f5847              889 stable/binary-all/Packages.gz
+ 31d2115ea368c4877abd1915a2fa89970e363b4d             1204 stable/binary-all/Release
  be1c830693920fc17cd427303a137ba9a9f98b16             2734 testing/binary-all/Packages
- fe15ad5c0824f2469b922dc4628b45f6ddbda957              895 testing/binary-all/Packages.gz
- 8918d0b3f93e929740f91fbacb460e932b520ca3             1204 testing/binary-all/Release
+ 021ecd4161d2775efcbca042b53562e754469d6c              895 testing/binary-all/Packages.gz
+ b4f5e4ee83f333125289bdc37de604664ae09c34             1204 testing/binary-all/Release
 SHA256:
- ec9167688463812201cbb9b59c43d209148bba9ebd8e4629720a04f2849d067f              165 Release
+ b2c1d59f519043ef2015a4b52b33b8e736b88df270252254881a46d7c84e600d              165 Release
  53f9e32483834cdc5b610072928d41e32351ea1b2d56a07053aac25b47967ab7             2626 stable/binary-all/Packages
- 7fe558ab91db2808da95a792fd0368f969d268d6f5a28cbf9146b75da88ec82e              889 stable/binary-all/Packages.gz
- 57673e796a8629b08d648fd3a486dedbb6b34c7dc317bdda8e3b4ec5078953d6             1204 stable/binary-all/Release
+ 30a803b1ecab86ccb945d2cfa1b76b3dc8c9d28edf940e6ffa2014c7a41031c9              889 stable/binary-all/Packages.gz
+ c180c90ab3e24e4feeffd5486a6efac50a2353bcec6a436882ffb0bdb2295c19             1204 stable/binary-all/Release
  21d61b6209d77faa413a9db5c13cc17d9907cc322bbad635aefe812c08b6fa08             2734 testing/binary-all/Packages
- 8471b1b0a7c2e29e73a4e10d1af7267aa4c609d07887db5c217bba70950d4be3              895 testing/binary-all/Packages.gz
- 22576786e2371d1cdac0b00892e708d6a9f42dc01bc64608eece125f85999f7c             1204 testing/binary-all/Release
+ 90326102f56b2ed15cc13e92831f1597eb857bfcd9b66ab96dc026b9957c00cb              895 testing/binary-all/Packages.gz
+ 4c2eb645bf23778dd0143a4702c6d1954b23bfd806df50ed3721165ef6e27e66             1204 testing/binary-all/Release
 SHA512:
- 09984545103d5840af1672777e9742ed8bd0f4f0effb0ca924d456d419df7ed47f39efe2845186111342f82f760275583487af353d5a61cdd60139367ce3db67              165 Release
+ 87f1723e1ddede9e487dc8962f2e9b7916085ce67f20540565b042c91f6f8ec5c02e4de53f87744fedccf3ad28c3f17f43791d7f49c816f54de3e2a04f85e50f              165 Release
  6d263d0144680654c3a9a1507f2c19ea61a2db76cd8595cf8df44f285b718fcbece7d98c14365bb76ca51a65c9c17486e99f116243f166e5a706a4d95fc14eb6             2626 stable/binary-all/Packages
- bfb0fa5932b8a106871e024c8758394a296b35ca2977c380ad99aaf51a88e1d34f60994d7d810c46418261f4329cea324756745137848f254e65769c82f1100f              889 stable/binary-all/Packages.gz
- c755a2061c6858ebf7e9b3b59334bd33dfb9f3162e43cb78f0af9b720e7974a1fa54ca8c2053da697ddd96b9c8b119aebc2330ec15b6311b091deada029d1270             1204 stable/binary-all/Release
+ 9e20247c6bbb5247099c3b12ce3a2fa32bd59b1ae42229af80d839464549b068e5e1cb0cde973f3753326a2006411e1aa799bdec468d64971b54178864b328ba              889 stable/binary-all/Packages.gz
+ c31b3447265b383fa7fbbaae902a15614a7b28715f1609d33fcfcbe44a18fed9294de61d3da89afc85ef6893366f25e3f93fd99d77ea10d0c0576501e14369f3             1204 stable/binary-all/Release
  2f9097cf4d4bccc59145d504ec0e69196d6c950fde7c3ff3c4533c6f1852a3d3e1c303ee8b33d80464ba5ad5e8fc51e7ea6e23f62ecdacbc8932b3483616ffc3             2734 testing/binary-all/Packages
- c0a11b82463a2b30054d07cd1c02bfa671a1f54354d6dac426e64c1ca012dc2ad50a167bb90785b8646b80d68bad73e3ceb432edb690d41dfeb60f1edafc4a05              895 testing/binary-all/Packages.gz
- cf996aa9bb77a4aaab873905eba8f07f5b799c8ca78b27a1127560c9087342adc44174d8441502cc6cfc112f050626d3d50fe1e4b605e4832db7050dc8d5a53e             1204 testing/binary-all/Release
+ d7dfe10ce3badb58e966ae7f9c25d044cca0fd8007f84a56c151bd893611f112e72aeea7a03f4168c6d226bd4d9d05e40460581e0928bce9d757f7e46f3ed056              895 testing/binary-all/Packages.gz
+ 9854f628d2cfc318320a8e724a5b68a5e30d88dd7c71b01f3e898ca636ef745bbde86e8c4b25e691aa2c6b7a7f3917d3b2e64ab064d464538a5493a06cf12e6f             1204 testing/binary-all/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQFCBAEBCgAsFiEEIKegvFheN6p88UpzVzPPU0nq/+YFAmsfqRwOHHRlYW1AcGk0
-ai5jb20ACgkQVzPPU0nq/+aojwf9E98pJorRYoTcOueDJhuvzpO0+DMU8Q2j1mak
-QA8F3OK8dBmPTx05uK6pLAgJ5v+5vnUCJxsMfj+QzuTzMONJHGm6C1lJZ+yonYts
-/I+0KrVoLQb514oojI0hKg7zY62haVEO9uCndX66HFVSa84KfyEdnzA0gohCo1Jc
-E1N+jyd9Ib3E2BhqVTP5qxVv7AzWPCh8Xdp3q9xLuCnyuRpbvKojY1U2ARSOBxCf
-at7KY8myERlbmpOxJQmJOfOdS3MRTiPSri6fOsMF9ocv3DyAQI0gQMi2UizNMxfm
-1LKeWyoAuU3BvlXhQyDkvYFdsJmok9WgRSoNR/aXl3RZhxUIDA==
-=XBEL
+iQFCBAEBCgAsFiEEIKegvFheN6p88UpzVzPPU0nq/+YFAmsuw0gOHHRlYW1AcGk0
+ai5jb20ACgkQVzPPU0nq/+Yw5AgAk83Una8sPtV2eXyJst4XmlF4bu4+C65DH+6Z
+wfFzvF7qFTFLpfS3MmMmUVizWD6xqqsREDagTC+pMOy44jDVVmrTesWOzF4mYTqn
+jOvjVHPWZX3WefmBzxxAPUi06/iA0UhTmUWkREqdk8ZHYh7chClA8ZbLa9PI3Pme
+c38S4/b0mslpXp6oNgG8Q5vtaji+FiqS+vUYrcp/L7azsjH+TuIo5hUv2ONr+fsw
+kyDgy5qSod2nmEXDMM/zieCC0TNIj/8mzSYolgUL+x0cef7mPfxvbMaLKv8kpI9p
+/rRXMWw4mE+oy9zvKe3ae3sE34yALIe8Dl/TATkErmZGS0H7RA==
+=auNF
 -----END PGP SIGNATURE-----
