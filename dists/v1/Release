@@ -1,39 +1,39 @@
 Architectures: all
 Codename: v1
 Components: stable testing
-Date: Fri, 25 Dec 2026 19:26:00 +0000
+Date: Wed, 30 Dec 2026 15:35:21 +0000
 Label: The Pi4J Project
 Origin: https://pi4j.com/download
 Suite: v1
 MD5Sum:
- 230d6f22650c6ee111a5693aa321a6a3              165 Release
+ 9f7d6e021c369d21f0a0974289756c01              165 Release
  cbcb54ab5bec45199b30d7e61055dc23             2626 stable/binary-all/Packages
- 7209cdd4d2b13f7e6afd3d8bc12294db              889 stable/binary-all/Packages.gz
- 3818d655b646fd753ea32b0c1da92665             1204 stable/binary-all/Release
+ e797f0e6c4b7b0aaf47431b5dfb16f1d              889 stable/binary-all/Packages.gz
+ 42902540967ae8e090c7ddee87b52319             1204 stable/binary-all/Release
  7d5b8bc41475361cc587cb96badbf4c5             2734 testing/binary-all/Packages
- 47a0f8a8403b841fd92d54f5c32d3a27              895 testing/binary-all/Packages.gz
- 35d59095fbafa36dfa5cc7aed1c7009c             1204 testing/binary-all/Release
+ e9878ebebe8796ef7b4ed317c84c65a9              895 testing/binary-all/Packages.gz
+ 4923645def59c2be98f26fcf49659a52             1204 testing/binary-all/Release
 SHA1:
- cc0d849008e608048efc3435fb05f630d8db1d80              165 Release
+ cf34e2604bf3cdb781fcbdf35d086104fb2d3b04              165 Release
  a5ba96d0cb0d700c4e8cc49712f77a10e8d7471f             2626 stable/binary-all/Packages
- 60d7bb33371897ceb199451e506f71953e7f5847              889 stable/binary-all/Packages.gz
- 31d2115ea368c4877abd1915a2fa89970e363b4d             1204 stable/binary-all/Release
+ 361d477812f41d28a836f483754a7c99d02a505c              889 stable/binary-all/Packages.gz
+ 9fc1782a5c03183196117c02644ec680f5933273             1204 stable/binary-all/Release
  be1c830693920fc17cd427303a137ba9a9f98b16             2734 testing/binary-all/Packages
- 021ecd4161d2775efcbca042b53562e754469d6c              895 testing/binary-all/Packages.gz
- b4f5e4ee83f333125289bdc37de604664ae09c34             1204 testing/binary-all/Release
+ 7b6d683cf8c653ddc1b9274a88ec2944ca3288b0              895 testing/binary-all/Packages.gz
+ fcdea2707435b298f3e60e1377ae9a3a734868d8             1204 testing/binary-all/Release
 SHA256:
- b2c1d59f519043ef2015a4b52b33b8e736b88df270252254881a46d7c84e600d              165 Release
+ 1c0cce922f2b32699137e759eb47087373905c017acf03fddf3bfb9e4ad4f8bf              165 Release
  53f9e32483834cdc5b610072928d41e32351ea1b2d56a07053aac25b47967ab7             2626 stable/binary-all/Packages
- 30a803b1ecab86ccb945d2cfa1b76b3dc8c9d28edf940e6ffa2014c7a41031c9              889 stable/binary-all/Packages.gz
- c180c90ab3e24e4feeffd5486a6efac50a2353bcec6a436882ffb0bdb2295c19             1204 stable/binary-all/Release
+ 837db8cf93ca680e3d87afb551f6ec3a6cc1458b319c10608d3c38c6a94343c0              889 stable/binary-all/Packages.gz
+ d572f77065c63e7cccaadeed38aca6a4b41113962d238c7f0d95b8cd25041e8c             1204 stable/binary-all/Release
  21d61b6209d77faa413a9db5c13cc17d9907cc322bbad635aefe812c08b6fa08             2734 testing/binary-all/Packages
- 90326102f56b2ed15cc13e92831f1597eb857bfcd9b66ab96dc026b9957c00cb              895 testing/binary-all/Packages.gz
- 4c2eb645bf23778dd0143a4702c6d1954b23bfd806df50ed3721165ef6e27e66             1204 testing/binary-all/Release
+ fe8b788fb30c269d8f5ca0ccad2e85251c413388e78267220e7f0c097ffd2ddf              895 testing/binary-all/Packages.gz
+ 872e71d180d9bcb1bdbd7b251b430c83d2f20597b27b35fd216aca395cbb9911             1204 testing/binary-all/Release
 SHA512:
- 87f1723e1ddede9e487dc8962f2e9b7916085ce67f20540565b042c91f6f8ec5c02e4de53f87744fedccf3ad28c3f17f43791d7f49c816f54de3e2a04f85e50f              165 Release
+ b4ab9f2465d775842a75f82a845065c6d9e8a74f9a1b18c9b968259c4f7d7d6e667389946f15b597acad73dcba33cfa833dd8a4055de953d4e88e6ab8be1c5a2              165 Release
  6d263d0144680654c3a9a1507f2c19ea61a2db76cd8595cf8df44f285b718fcbece7d98c14365bb76ca51a65c9c17486e99f116243f166e5a706a4d95fc14eb6             2626 stable/binary-all/Packages
- 9e20247c6bbb5247099c3b12ce3a2fa32bd59b1ae42229af80d839464549b068e5e1cb0cde973f3753326a2006411e1aa799bdec468d64971b54178864b328ba              889 stable/binary-all/Packages.gz
- c31b3447265b383fa7fbbaae902a15614a7b28715f1609d33fcfcbe44a18fed9294de61d3da89afc85ef6893366f25e3f93fd99d77ea10d0c0576501e14369f3             1204 stable/binary-all/Release
+ 248295bfd61f54e83b0db38fa2ee677e82759ed40f1fe064216985c429caffa6ce95699fd7525c3b81a7b8788a6b17b4439f7ffe7f6ebbf1a833f7ef901e40b3              889 stable/binary-all/Packages.gz
+ 0398b71017efd7e7d5f73fb3a0663aa39e251e026d0d5782fbae85b7fffab4b01adc537c58095ee8bf27cfe3357661151a91c1ae9a16856898bde47b880f3c65             1204 stable/binary-all/Release
  2f9097cf4d4bccc59145d504ec0e69196d6c950fde7c3ff3c4533c6f1852a3d3e1c303ee8b33d80464ba5ad5e8fc51e7ea6e23f62ecdacbc8932b3483616ffc3             2734 testing/binary-all/Packages
- d7dfe10ce3badb58e966ae7f9c25d044cca0fd8007f84a56c151bd893611f112e72aeea7a03f4168c6d226bd4d9d05e40460581e0928bce9d757f7e46f3ed056              895 testing/binary-all/Packages.gz
- 9854f628d2cfc318320a8e724a5b68a5e30d88dd7c71b01f3e898ca636ef745bbde86e8c4b25e691aa2c6b7a7f3917d3b2e64ab064d464538a5493a06cf12e6f             1204 testing/binary-all/Release
+ 201705024f0106b9451928e0c1883e12b3a1752ace3b291b354972289bc3434042b2f3429a8ec7684078a21de7ffb75564e2d43844fb4c71a3bff805e5461b08              895 testing/binary-all/Packages.gz
+ 22b0f9e53966e643bff1a863212be5fa97a1e42f59a4515e0f112ff4f87674f9709f49531db1f364925de65dc1155bc4ec21ee7f870cd8ed4765faa4ceba7900             1204 testing/binary-all/Release
